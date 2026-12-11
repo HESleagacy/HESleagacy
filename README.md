@@ -7,4 +7,4 @@ I work on ML systems, primarily LLM inference, GPU optimisation and distributed 
 
 Currently investigating the computational trade-offs behind efficient intelligence.
 
-[LinkedIn](https://www.linkedin.com/in/sarvadubey/) · [Research](https://github.com/HESleagacy/CUDA_Ate_KV) · [GitHub](https://github.com/HESleagacy)
+[LinkedIn](https://www.linkedin.com/in/sarvadubey/) · [Research](https://github.com/HESleagacy/CUDA_Ate_KV) 
