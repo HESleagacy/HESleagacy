@@ -7,4 +7,9 @@ I work on ML systems, primarily LLM inference, GPU optimisation and distributed 
 
 Currently investigating the computational trade-offs behind efficient intelligence.
 
-[LinkedIn](https://www.linkedin.com/in/sarvadubey/) · [Research](https://github.com/HESleagacy/CUDA_Ate_KV) 
+[LinkedIn](https://www.linkedin.com/in/sarvadubey/) · [Research](#research)
+
+## Research
+
+- [CUDA Graphs Ate My KV Cache](https://github.com/HESleagacy/CUDA_Ate_KV) — Measured the trade-off between faster decoding and KV cache capacity in vLLM.
+- [Reusing Go Build Outputs in Jaeger CI](https://github.com/HESleagacy/Trial_Baseline) — Benchmarked coverage build caching in a sandbox while keeping storage end-to-end jobs independent.
