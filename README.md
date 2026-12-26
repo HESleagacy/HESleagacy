@@ -13,3 +13,4 @@ Currently investigating the computational trade-offs behind efficient intelligen
 
 - [CUDA Graphs Ate My KV Cache](https://github.com/HESleagacy/CUDA_Ate_KV) — Measured the trade-off between faster decoding and KV cache capacity in vLLM.
 - [Reusing Go Build Outputs in Jaeger CI](https://github.com/HESleagacy/Trial_Baseline) — Benchmarked coverage build caching in a sandbox while keeping storage end-to-end jobs independent.
+- [Custom PLE Lab](https://github.com/HESleagacy/Custom-PLE-Lab) — Built original engineering cases, inspired by Physical-Engineering's Last Exam, to tell real agent harness gains from noise.
